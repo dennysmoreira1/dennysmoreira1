@@ -47,6 +47,10 @@
 ### 📊 Estadísticas en GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dennysmoreira1&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de Dennys" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dennysmoreira1&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=dennysmoreira1&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de Dennys" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dennysmoreira1&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dennysmoreira1&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
 </p>
